@@ -1,0 +1,119 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+.ENV/
+venv.bak/
+
+# pyenv
+.python-version
+
+# Pipenv
+Pipfile.lock
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+# If you store user-uploaded files here during development:
+media/
+# Collected static files
+/staticfiles/
+# If you commit `static/` in repo, don't ignore it; ignore only collected staticfiles above.
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Sphinx documentation
+docs/_build/
+
+# IDEs
+.idea/
+.vscode/
+
+# mypy
+.mypy_cache/
+
+# Editors
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+
+# Windows specific
+Desktop.ini
+$RECYCLE.BIN/
+
+# Secrets / environment variables
+.env
+.env.*.local
+secrets.yml
+credentials.json
+
+# Logs and databases
+*.log
+
+# Build artifacts
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Backup and temporary files
+*~
+*.swp
+*.swo
+
